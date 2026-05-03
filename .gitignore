@@ -1,0 +1,19 @@
+# Symphony CMS – Konfiguration & Zugangsdaten
+manifest/config.php
+
+# Laufzeit-Daten
+manifest/cache/*
+manifest/logs/*
+manifest/tmp/*
+
+# Composer Dependencies
+vendor/
+
+# Uploads (Nutzerdaten, kein Code)
+workspace/uploads/*
+
+# macOS
+.DS_Store
+
+# JIT Image Cache
+workspace/jit-image-manipulation/*
