@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension id="sass_compiler" status="experimental" xmlns="http://symphony-cms.com/schemas/extension/1.0">
+	<name>SASS Compiler</name>
+	<description>Compile SASS- and SCSS-files to proper CSS</description>
+	<repo type="github">https://github.com/nils-werner/sass_compiler</repo>
+	<types>
+		<type>Workflow</type>
+	</types>
+	<authors>
+		<author>
+			<name github="nils-werner" symphony="phoque">Nils Werner</name>
+			<website>http://www.phoque.de/</website>
+		</author>
+	</authors>
+	<media>
+	</media>
+	<releases>
+		<release version="1.1" date="2015-07-05" min="2.6">
+			Symphony 2.6 compatibility
+		</release>
+		<release version="1.0" date="2013-02-02" min="2.3" max="2.5.3">
+			Initial Release
+		</release>
+	</releases>
+</extension>

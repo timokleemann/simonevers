@@ -1,0 +1,33 @@
+============================================
+Log Created: 2018-10-17T10:04:47+02:00
+============================================
+Symphony Log
+Opened:  2018-10-17T10:04:47+02:00
+Version: 2.7.7
+Domain:  seco.designbits.de
+--------------------------------------------
+
+============================================
+INSTALLATION PROCESS STARTED (2018-10-17T10:06:02+02:00)
+============================================
+10/17/2018 10:06 am > Notice: MYSQL: Establishing Connection
+10/17/2018 10:06 am > Notice: MYSQL: Importing Table Schema
+10/17/2018 10:06 am > Notice: MYSQL: Creating Default Author
+10/17/2018 10:06 am > Notice: WRITING: Creating ‘manifest’ folder (/manifest)
+10/17/2018 10:06 am > Notice: WRITING: Creating ‘logs’ folder (/manifest/logs)
+10/17/2018 10:06 am > Notice: WRITING: Creating ‘cache’ folder (/manifest/cache)
+10/17/2018 10:06 am > Notice: WRITING: Creating ‘tmp’ folder (/manifest/tmp)
+10/17/2018 10:06 am > Notice: WRITING: Configuration File
+10/17/2018 10:06 am > Notice: CONFIGURING: Frontend
+10/17/2018 10:06 am > Notice: WRITING: Creating ‘workspace’ folder (/workspace)
+10/17/2018 10:06 am > Notice: WRITING: Creating ‘data-sources’ folder (/workspace/data-sources)
+10/17/2018 10:06 am > Notice: WRITING: Creating ‘events’ folder (/workspace/events)
+10/17/2018 10:06 am > Notice: WRITING: Creating ‘pages’ folder (/workspace/pages)
+10/17/2018 10:06 am > Notice: WRITING: Creating ‘utilities’ folder (/workspace/utilities)
+10/17/2018 10:06 am > Notice: CONFIGURING: Installing existing extensions
+============================================
+INSTALLATION COMPLETED: Execution Time - 1 sec (17.10.18 10:06:03)
+============================================
+
+
+
